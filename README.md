@@ -84,6 +84,7 @@ https://arxiv.org/abs/1909.01815
 - Unite the People dataset: http://up.is.tuebingen.mpg.de
 - CMU Panoptic dataset: http://domedb.perception.cs.cmu.edu/dataset.html
 - Human Behavioral Multiview Imaging Dataset (HUMBI): https://humbi-data.net/
+- HSRD-100, photogrammetry body scans of 10 people x 10 poses with source photos and metadata (CC BY 4.0): https://huggingface.co/datasets/digitalrealitylab/HSRD-100
 - Data from the GVV group: http://gvvperfcapeva.mpi-inf.mpg.de/
   - MuCo-3DHP: http://gvv.mpi-inf.mpg.de/projects/SingleShotMultiPerson/
   - MuPoTS-3D: http://gvv.mpi-inf.mpg.de/projects/SingleShotMultiPerson/
