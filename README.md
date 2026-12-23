@@ -31,7 +31,7 @@ https://arxiv.org/abs/1909.01815
 - Albedo Morphable Model: https://github.com/waps101/AlbedoMM
 - FaceVerse: https://www.liuyebin.com/faceverse/faceverse.html
 - INFACE: https://github.com/tillns/INFACE
-- GNM: https://github.com/google/GNM
+- GNM Head: https://google.github.io/GNM/head/index.html
 
 ## Body Models:
 - SMPL: A skinned Multi-Person Linear Model: http://smpl.is.tue.mpg.de/
@@ -40,6 +40,7 @@ https://arxiv.org/abs/1909.01815
 - GHUM & GHUML: Generative 3D Human Shape and Articulated Pose Models: https://github.com/google-research/google-research/tree/master/ghum
 - STAR: Sparse Articulated Human Body Model: http://star.is.tue.mpg.de/
 - MHR: https://github.com/facebookresearch/MHR
+- GNM Body: https://google.github.io/GNM/body
 
 ## Other Models:
 - The York Ear Model: https://www-users.cs.york.ac.uk/~nep/research/YEM/
@@ -140,6 +141,7 @@ https://arxiv.org/abs/1909.01815
 - VariTex: Variational Neural Face Textures: https://github.com/mcbuehler/VariTex
 - Facial Geometric Detail Recovery via Implicit Representation: https://github.com/deepinsight/insightface/tree/master/reconstruction/PBIDR
 - To fit or not to fit: Occlusion Robust MoFA: https://github.com/unibas-gravis/Occlusion-Robust-MoFA
+- GNM Prediction: https://github.com/google/GNM/blob/main/gnm/prediction/README.md
 
 ## Other
 - Three-D Safari https://github.com/silviazuffi/smalst
