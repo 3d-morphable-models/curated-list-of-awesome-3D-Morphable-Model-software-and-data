@@ -31,6 +31,7 @@ https://arxiv.org/abs/1909.01815
 - Albedo Morphable Model: https://github.com/waps101/AlbedoMM
 - FaceVerse: https://www.liuyebin.com/faceverse/faceverse.html
 - INFACE: https://github.com/tillns/INFACE
+- GNM: https://github.com/google/GNM
 
 ## Body Models:
 - SMPL: A skinned Multi-Person Linear Model: http://smpl.is.tue.mpg.de/
@@ -38,6 +39,8 @@ https://arxiv.org/abs/1909.01815
 - MPII Human Shape Model: http://humanshape.mpi-inf.mpg.de/ 
 - GHUM & GHUML: Generative 3D Human Shape and Articulated Pose Models: https://github.com/google-research/google-research/tree/master/ghum
 - STAR: Sparse Articulated Human Body Model: http://star.is.tue.mpg.de/
+- MHR: https://github.com/facebookresearch/MHR
+
 ## Other Models:
 - The York Ear Model: https://www-users.cs.york.ac.uk/~nep/research/YEM/
 - SMAL A Skinned Multi-Animal Linear Model of 3D Animal Shape http://smal.is.tue.mpg.de/
